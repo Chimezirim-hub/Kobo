@@ -1,17 +1,18 @@
 {
   "expo": {
-    "name": "kobo",
+    "name": "Kobo",
     "slug": "kobo",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "automatic",
     "ios": {
       "supportsTablet": true
     },
     "android": {
+      "package": "com.mext.kobo",
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#0B5F4E",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
@@ -20,6 +21,30 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "@react-native-vector-icons/material-design-icons",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#0B5F4E",
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 200
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#0E7C66"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "5bafa261-255b-4bd8-86e9-96fb359363bc"
+      }
+    },
+    "owner": "onyeukwu"
   }
 }
